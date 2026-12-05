@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: coast-city
+    runtime: python
+    buildCommand: "true"
+    startCommand: python server.py
+    envVars:
+      - key: LOBBY_PASSWORD
+        sync: false
